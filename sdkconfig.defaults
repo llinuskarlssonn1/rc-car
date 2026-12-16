@@ -1,3 +1,8 @@
+# Shared ESP-IDF config overrides (tracked in git).
+# Note: ESP-IDF only reads this file when sdkconfig.esp32-s3-devkitc-1 is missing.
+# After editing or pulling changes to this file, delete sdkconfig.esp32-s3-devkitc-1
+# and rebuild so it regenerates. If using menuconfig, copy changed options here.
+
 # Flash: 8MB QIO
 CONFIG_ESPTOOLPY_FLASHMODE_QIO=y
 CONFIG_ESPTOOLPY_FLASHSIZE_8MB=y
